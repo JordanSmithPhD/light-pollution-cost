@@ -1,0 +1,289 @@
+unit_label,UnitCode,UnitName,Year,Month,date,RecreationVisitors,NonRecreationVisitors
+Arches_National_Park,ARCH,Arches NP,2021,1,2021-01-01,48725,0
+Arches_National_Park,ARCH,Arches NP,2021,2,2021-02-01,53986,0
+Arches_National_Park,ARCH,Arches NP,2021,3,2021-03-01,151077,0
+Arches_National_Park,ARCH,Arches NP,2021,4,2021-04-01,193914,0
+Arches_National_Park,ARCH,Arches NP,2021,5,2021-05-01,225789,0
+Arches_National_Park,ARCH,Arches NP,2021,6,2021-06-01,238499,0
+Arches_National_Park,ARCH,Arches NP,2021,7,2021-07-01,211928,0
+Arches_National_Park,ARCH,Arches NP,2021,8,2021-08-01,167686,0
+Arches_National_Park,ARCH,Arches NP,2021,9,2021-09-01,193002,0
+Arches_National_Park,ARCH,Arches NP,2021,10,2021-10-01,169983,0
+Arches_National_Park,ARCH,Arches NP,2021,11,2021-11-01,98362,0
+Arches_National_Park,ARCH,Arches NP,2021,12,2021-12-01,53914,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,1,2021-01-01,8759,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,2,2021-02-01,7287,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,3,2021-03-01,7236,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,4,2021-04-01,14159,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,5,2021-05-01,34729,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,6,2021-06-01,47411,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,7,2021-07-01,54392,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,8,2021-08-01,47104,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,9,2021-09-01,44884,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,10,2021-10-01,22757,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,11,2021-11-01,12356,0
+Black_Canyon_of_the_Gunnison_National_Park,BLCA,Black Canyon of the Gunnison NP,2021,12,2021-12-01,7836,0
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,1,2021-01-01,37725,21178
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,2,2021-02-01,35653,18373
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,3,2021-03-01,96800,27415
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,4,2021-04-01,201771,33557
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,5,2021-05-01,294862,54043
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,6,2021-06-01,369184,62412
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,7,2021-07-01,284523,58553
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,8,2021-08-01,191404,61228
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,9,2021-09-01,287185,50725
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,10,2021-10-01,183461,26160
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,11,2021-11-01,77501,17842
+Bryce_Canyon_National_Park,BRCA,Bryce Canyon NP,2021,12,2021-12-01,44531,14166
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,1,2021-01-01,18837,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,2,2021-02-01,20164,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,3,2021-03-01,87001,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,4,2021-04-01,116971,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,5,2021-05-01,134778,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,6,2021-06-01,110508,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,7,2021-07-01,81922,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,8,2021-08-01,65853,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,9,2021-09-01,100238,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,10,2021-10-01,102731,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,11,2021-11-01,50323,0
+Canyonlands_National_Park,CANY,Canyonlands NP,2021,12,2021-12-01,22268,0
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,1,2021-01-01,20786,1730
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,2,2021-02-01,25718,2160
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,3,2021-03-01,115728,2982
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,4,2021-04-01,165498,8266
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,5,2021-05-01,221206,938
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,6,2021-06-01,189603,8233
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,7,2021-07-01,151042,6604
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,8,2021-08-01,93792,4452
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,9,2021-09-01,164879,7516
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,10,2021-10-01,164192,5000
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,11,2021-11-01,63192,5018
+Capitol_Reef_National_Park,CARE,Capitol Reef NP,2021,12,2021-12-01,29717,1864
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,1,2021-01-01,26400,465
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,2,2021-02-01,12758,465
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,3,2021-03-01,18487,465
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,4,2021-04-01,25909,465
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,5,2021-05-01,69330,6933
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,6,2021-06-01,126478,12648
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,7,2021-07-01,145788,14579
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,8,2021-08-01,102745,10275
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,9,2021-09-01,114157,11416
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,10,2021-10-01,70114,7011
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,11,2021-11-01,37464,465
+Cedar_Breaks_National_Monument,CEBR,Cedar Breaks NM,2021,12,2021-12-01,23256,465
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,1,2021-01-01,424,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,2,2021-02-01,180,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,3,2021-03-01,635,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,4,2021-04-01,3011,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,5,2021-05-01,4411,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,6,2021-06-01,4183,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,7,2021-07-01,3092,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,8,2021-08-01,3067,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,9,2021-09-01,4135,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,10,2021-10-01,5065,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,11,2021-11-01,2715,880
+Chaco_Culture_National_Historical_Park,CHCU,Chaco Culture NHP,2021,12,2021-12-01,1004,880
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,1,2021-01-01,19206,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,2,2021-02-01,14751,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,3,2021-03-01,22184,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,4,2021-04-01,48417,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,5,2021-05-01,85092,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,6,2021-06-01,186421,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,7,2021-07-01,222929,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,8,2021-08-01,154667,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,9,2021-09-01,116382,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,10,2021-10-01,78925,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,11,2021-11-01,53916,0
+Curecanti_National_Recreation_Area,CURE,Curecanti NRA,2021,12,2021-12-01,40835,0
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,1,2021-01-01,6962,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,2,2021-02-01,4017,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,3,2021-03-01,8660,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,4,2021-04-01,14991,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,5,2021-05-01,42235,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,6,2021-06-01,70251,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,7,2021-07-01,68362,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,8,2021-08-01,63472,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,9,2021-09-01,41103,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,10,2021-10-01,24750,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,11,2021-11-01,10289,61
+Dinosaur_National_Monument,DINO,Dinosaur NM,2021,12,2021-12-01,4468,61
+El_Morro_National_Monument,ELMO,El Morro NM,2021,1,2021-01-01,2527,557
+El_Morro_National_Monument,ELMO,El Morro NM,2021,2,2021-02-01,2543,561
+El_Morro_National_Monument,ELMO,El Morro NM,2021,3,2021-03-01,5184,1143
+El_Morro_National_Monument,ELMO,El Morro NM,2021,4,2021-04-01,5902,1254
+El_Morro_National_Monument,ELMO,El Morro NM,2021,5,2021-05-01,9982,1974
+El_Morro_National_Monument,ELMO,El Morro NM,2021,6,2021-06-01,5972,1181
+El_Morro_National_Monument,ELMO,El Morro NM,2021,7,2021-07-01,8403,1662
+El_Morro_National_Monument,ELMO,El Morro NM,2021,8,2021-08-01,7259,1436
+El_Morro_National_Monument,ELMO,El Morro NM,2021,9,2021-09-01,6511,1383
+El_Morro_National_Monument,ELMO,El Morro NM,2021,10,2021-10-01,6531,1440
+El_Morro_National_Monument,ELMO,El Morro NM,2021,11,2021-11-01,3512,775
+El_Morro_National_Monument,ELMO,El Morro NM,2021,12,2021-12-01,2408,531
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,1,2021-01-01,16359,1598
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,2,2021-02-01,19694,1505
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,3,2021-03-01,47192,1598
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,4,2021-04-01,60417,1580
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,5,2021-05-01,61724,1598
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,6,2021-06-01,60582,1580
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,7,2021-07-01,58619,1598
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,8,2021-08-01,45750,1580
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,9,2021-09-01,53910,1598
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,10,2021-10-01,54713,1598
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,11,2021-11-01,44395,1580
+Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),WUPA+SUCR+WACA,Flagstaff Area National Monuments (roll-up),2021,12,2021-12-01,22071,1598
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,1,2021-01-01,392,5
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,2,2021-02-01,376,10
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,3,2021-03-01,1271,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,4,2021-04-01,1232,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,5,2021-05-01,1890,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,6,2021-06-01,1765,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,7,2021-07-01,1421,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,8,2021-08-01,1097,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,9,2021-09-01,999,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,10,2021-10-01,986,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,11,2021-11-01,743,20
+Fort_Union_National_Monument,FOUN,Fort Union NM,2021,12,2021-12-01,446,20
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,1,2021-01-01,164922,408
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,2,2021-02-01,161428,704
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,3,2021-03-01,317054,1222
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,4,2021-04-01,421232,1434
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,5,2021-05-01,484442,1706
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,6,2021-06-01,538530,456
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,7,2021-07-01,556766,4568
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,8,2021-08-01,430684,2058
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,9,2021-09-01,399321,2532
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,10,2021-10-01,430734,1056
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,11,2021-11-01,346971,1442
+Grand_Canyon_National_Park,GRCA,Grand Canyon NP,2021,12,2021-12-01,280593,657
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,1,2021-01-01,4824,35
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,2,2021-02-01,4748,35
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,3,2021-03-01,16152,35
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,4,2021-04-01,31134,35
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,5,2021-05-01,84669,45
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,6,2021-06-01,123564,45
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,7,2021-07-01,116377,45
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,8,2021-08-01,90498,45
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,9,2021-09-01,59895,45
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,10,2021-10-01,44515,35
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,11,2021-11-01,16903,35
+Great_Sand_Dunes_National_Park_and_Preserve,GRSA,Great Sand Dunes NP & PRES,2021,12,2021-12-01,9334,35
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,1,2021-01-01,296,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,2,2021-02-01,519,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,3,2021-03-01,1341,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,4,2021-04-01,3944,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,5,2021-05-01,4858,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,6,2021-06-01,2698,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,7,2021-07-01,3051,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,8,2021-08-01,2114,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,9,2021-09-01,3762,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,10,2021-10-01,3006,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,11,2021-11-01,856,25
+Hovenweep_National_Monument,HOVE,Hovenweep NM,2021,12,2021-12-01,265,25
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,1,2021-01-01,1250,60
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,2,2021-02-01,1250,60
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,3,2021-03-01,6464,60
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,4,2021-04-01,14157,60
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,5,2021-05-01,15479,60
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,6,2021-06-01,8634,80
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,7,2021-07-01,5380,80
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,8,2021-08-01,2565,80
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,9,2021-09-01,6073,80
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,10,2021-10-01,7003,60
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,11,2021-11-01,3974,60
+Natural_Bridges_National_Monument,NABR,Natural Bridges NM,2021,12,2021-12-01,1255,60
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,1,2021-01-01,679,32
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,2,2021-02-01,951,32
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,3,2021-03-01,1612,32
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,4,2021-04-01,2519,32
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,5,2021-05-01,3272,32
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,6,2021-06-01,3313,36
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,7,2021-07-01,2328,36
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,8,2021-08-01,1932,36
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,9,2021-09-01,2704,36
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,10,2021-10-01,2779,36
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,11,2021-11-01,1311,32
+Pipe_Spring_National_Monument,PISP,Pipe Spring NM,2021,12,2021-12-01,626,32
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,1,2021-01-01,2932,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,2,2021-02-01,1890,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,3,2021-03-01,2780,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,4,2021-04-01,3012,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,5,2021-05-01,3747,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,6,2021-06-01,3129,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,7,2021-07-01,3835,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,8,2021-08-01,2803,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,9,2021-09-01,3164,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,10,2021-10-01,4206,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,11,2021-11-01,2994,0
+Salinas_Pueblo_Missions_National_Monument,SAPU,Salinas Pueblo Missions NM,2021,12,2021-12-01,3588,0
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,1,2021-01-01,4267,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,2,2021-02-01,4881,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,3,2021-03-01,11955,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,4,2021-04-01,14669,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,5,2021-05-01,15199,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,6,2021-06-01,14750,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,7,2021-07-01,14305,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,8,2021-08-01,9582,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,9,2021-09-01,10537,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,10,2021-10-01,13022,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,11,2021-11-01,8024,1000
+Sunset_Crater_Volcano_National_Monument,SUCR,Sunset Crater Volcano NM,2021,12,2021-12-01,4462,1000
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,1,2021-01-01,854,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,2,2021-02-01,640,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,3,2021-03-01,1576,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,4,2021-04-01,4357,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,5,2021-05-01,14189,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,6,2021-06-01,25066,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,7,2021-07-01,25278,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,8,2021-08-01,18896,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,9,2021-09-01,17227,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,10,2021-10-01,11261,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,11,2021-11-01,2472,0
+Timpanogos_Cave_National_Monument,TICA,Timpanogos Cave NM,2021,12,2021-12-01,735,0
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,1,2021-01-01,3102,0
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,2,2021-02-01,1998,0
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,3,2021-03-01,3565,0
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,4,2021-04-01,4447,0
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,5,2021-05-01,8235,2
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,6,2021-06-01,9105,59
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,7,2021-07-01,6855,97
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,8,2021-08-01,9555,125
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,9,2021-09-01,10638,96
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,10,2021-10-01,10271,179
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,11,2021-11-01,5506,35
+Valles_Caldera_National_Preserve,VALL,Valles Caldera NPRES,2021,12,2021-12-01,3301,6
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,1,2021-01-01,6177,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,2,2021-02-01,8654,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,3,2021-03-01,17884,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,4,2021-04-01,25642,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,5,2021-05-01,26633,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,6,2021-06-01,20285,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,7,2021-07-01,19874,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,8,2021-08-01,12635,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,9,2021-09-01,18723,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,10,2021-10-01,24256,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,11,2021-11-01,23404,40
+Walnut_Canyon_National_Monument,WACA,Walnut Canyon NM,2021,12,2021-12-01,8161,40
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,1,2021-01-01,5915,558
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,2,2021-02-01,6159,465
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,3,2021-03-01,17353,558
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,4,2021-04-01,20106,540
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,5,2021-05-01,19892,558
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,6,2021-06-01,25547,540
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,7,2021-07-01,24440,558
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,8,2021-08-01,23533,540
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,9,2021-09-01,24650,558
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,10,2021-10-01,17435,558
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,11,2021-11-01,12967,540
+Wupatki_National_Monument,WUPA,Wupatki NM,2021,12,2021-12-01,9448,558
+Zion_National_Park,ZION,Zion NP,2021,1,2021-01-01,172747,1860
+Zion_National_Park,ZION,Zion NP,2021,2,2021-02-01,160232,1680
+Zion_National_Park,ZION,Zion NP,2021,3,2021-03-01,429455,1860
+Zion_National_Park,ZION,Zion NP,2021,4,2021-04-01,469775,1800
+Zion_National_Park,ZION,Zion NP,2021,5,2021-05-01,610301,1860
+Zion_National_Park,ZION,Zion NP,2021,6,2021-06-01,675799,1800
+Zion_National_Park,ZION,Zion NP,2021,7,2021-07-01,581496,1860
+Zion_National_Park,ZION,Zion NP,2021,8,2021-08-01,466928,1860
+Zion_National_Park,ZION,Zion NP,2021,9,2021-09-01,483180,1800
+Zion_National_Park,ZION,Zion NP,2021,10,2021-10-01,469379,1860
+Zion_National_Park,ZION,Zion NP,2021,11,2021-11-01,308560,1800
+Zion_National_Park,ZION,Zion NP,2021,12,2021-12-01,211983,1860

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article and this repository."
+title: "Analysis for Artificial Light at Night Erodes Cultural Ecosystem Services at Scale"
+type: software
+authors:
+  - family-names: Smith
+    given-names: Jordan W.
+    orcid: "https://orcid.org/0000-0001-7036-4887"
+repository-code: "https://github.com/JordanSmithPhD/alan-ces"
+license: MIT
+version: 0.2.0

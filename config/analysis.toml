@@ -1,0 +1,149 @@
+[project]
+analysis_version = "0.2.0"
+upstream_repository = "https://github.com/JordanSmithPhD/alan-ces"
+upstream_audit_commit = "a555143e52a423c72fd6f96cdae706ec7fa7f37a"
+random_seed = 42
+
+[inputs]
+restricted_survey_panel = "analysis/Data/Survey/utah_dark_skies_study_panel_35_final_skyquality_with_factor.csv"
+sky_panel = "data/derived/night_visibility_bortle_panel_20210401_20220531.csv"
+alr_panel = "data/derived/alr_predictions_20210401_20220531.csv"
+site_locations = "data/derived/site_locations.csv"
+nps_visitation = "data/derived/nps_monthly_recreation_visits_2021.csv"
+state_visitation = "data/derived/utah_state_parks_monthly_visitation_2021.csv"
+validation_matches = "data/derived/gan_vs_proxy_matched.csv"
+
+[outputs]
+model_panel = "data/processed/model_panel.csv"
+results_dir = "results"
+figures_dir = "figures/generated"
+
+[figure3]
+# The exact input snapshot and Matplotlib version used for the submitted Figure 3
+# are no longer present. Preserve the authoritative manuscript asset byte-for-byte.
+# The Python fallback retains the original notebook's plotting and median logic.
+archived_source = "manuscript/Figure3.png"
+sha256 = "dbc98fc2de1abeb9438f873d67bbab3afd8578963270c51c334ba34f084fb37b"
+
+[model]
+# This exclusion is inherited from the legacy notebook but lacks an authoritative
+# scientific rationale. It remains explicit and is reported in every run manifest.
+excluded_park_units = [37]
+optimizer = "bfgs"
+max_iterations = 5000
+gradient_tolerance = 1e-7
+alternative_constant_policy = "chosen_alternatives_with_pooled_reference"
+
+[nested_logit]
+# Geographic clusters are derived only from the frozen site coordinates using
+# complete linkage on unit-sphere chord distance, then checked against the
+# versioned memberships in src/alan_ces/nested_logit.py. The upper bound exceeds
+# one so the diagnostic can reveal a random-utility-inconsistent estimate rather
+# than silently forcing it to the conditional-logit boundary.
+nest_count = 4
+availability_park_units = [1, 2, 3, 4, 5, 6, 7, 8, 10]
+lambda_lower = 0.02
+lambda_upper = 3.0
+
+[welfare]
+year = 2021
+months = [4, 5, 9, 10]
+shock_standard_deviations = 0.1
+# Non-primary quality-target sensitivity scenarios. Because both modeled sky
+# metrics are bad-condition measures (higher values are worse), the 75th and
+# 90th percentiles of quality map to the 25th and 10th percentiles of badness.
+# Park-months already at or better than a target receive no change.
+quality_target_percentiles = [0.75, 0.90]
+dark_sky_participation_share = 0.50
+dark_sky_participation_sensitivity = [0.30, 0.50, 0.6119873817, 0.70]
+surveyed_park_units = [1, 2, 3, 4, 5, 6, 7, 8, 10]
+reentry_rate_lower_loss = 3.2
+reentry_rate_upper_loss = 1.1
+
+[visitation.park_unit_overrides]
+# The frozen NPS table contains both a roll-up and its three component units.
+# Only the roll-up maps to the one composite alternative in the site registry.
+"Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA)" = 19
+
+[benchmarks]
+source_panel_rows = 28712
+source_panel_respondents = 776
+source_panel_chosen_rows = 776
+panel_rows = 23458
+panel_respondents = 634
+panel_alternatives = 37
+panel_chosen_rows = 634
+environment_rows = 15762
+environment_sites = 37
+environment_days = 426
+dark_sky_respondents = 388
+primary_model_groups = 333
+primary_model_rows = 11808
+non_dark_model_groups = 202
+non_dark_model_rows = 7176
+welfare_mapped_sites = 31
+welfare_park_month_rows = 279
+welfare_target_month_rows = 124
+
+[regression_benchmarks]
+# These targets describe the converged migration specification. The archived
+# notebook targets are separately retained in docs/migration-audit.md because
+# they came from a nonidentified all-park-ASC specification stopped early.
+strict = true
+coefficient_tolerance = 0.01
+log_likelihood_tolerance = 0.05
+
+[regression_benchmarks.models.base]
+log_likelihood = -599.3463
+
+[regression_benchmarks.models.meteorological]
+log_likelihood = -569.4722
+
+[regression_benchmarks.models.bortle_simple]
+log_likelihood = -561.7196
+
+[regression_benchmarks.models.bortle_residual]
+log_likelihood = -549.3216
+
+[regression_benchmarks.models.bortle_residual.coefficients]
+log_t_cost_z = -2.4955
+tmin_z = 0.7155
+prcp_z = -1.0970
+wspd_z = -0.4837
+bortle_observed_cont_z = -0.6457
+skyglow_bad_resid_z = -0.0890
+moon_bad_resid_z = -1.1777
+humidity_bad_resid_z = -0.8601
+
+[regression_benchmarks.models.alr]
+log_likelihood = -556.0333
+
+[regression_benchmarks.models.alr.coefficients]
+log_t_cost_z = -2.7404
+tmin_z = 0.8217
+prcp_z = -1.1373
+wspd_z = -0.4414
+alr_mean_all_sky_calibrated_z = -2.8727
+
+[regression_benchmarks.models.bortle_residual_non_dark]
+log_likelihood = -309.0849
+
+[regression_benchmarks.models.bortle_residual_non_dark.coefficients]
+log_t_cost_z = -2.9173
+tmin_z = 0.3830
+prcp_z = -0.7989
+wspd_z = -0.2670
+bortle_observed_cont_z = -0.3264
+skyglow_bad_resid_z = -0.1123
+moon_bad_resid_z = -0.0027
+humidity_bad_resid_z = -0.7982
+
+[regression_benchmarks.models.alr_non_dark]
+log_likelihood = -296.5101
+
+[regression_benchmarks.models.alr_non_dark.coefficients]
+log_t_cost_z = -3.9172
+tmin_z = 0.4531
+prcp_z = -0.8862
+wspd_z = -0.2353
+alr_mean_all_sky_calibrated_z = -7.2408

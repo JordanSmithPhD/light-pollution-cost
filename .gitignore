@@ -1,0 +1,79 @@
+# Python and tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+tmp/
+
+# Local credentials and machine configuration
+.env
+.env.*
+!.env.example
+
+# macOS / editor files
+.DS_Store
+*.swp
+*~
+
+# Local editorial workbook contains machine-specific Office metadata and is not
+# part of the reproducible analysis release.
+word-count.xlsx
+aas-2028-presentation/
+manuscript/Literature_Review.docx
+
+# The complete pre-migration Colab workspace is retained locally for forensic
+# comparison only. It includes participant identifiers, stale notebook outputs,
+# embedded credentials, licensed assets, and unminimized validation records.
+analysis/
+
+# Large, externally licensed, or non-canonical legacy assets
+analysis/Data/Spatial/
+analysis/Data/Validation/GaN*.csv
+analysis/Data/**/*.xlsx
+analysis/Data/**/*.zip
+analysis/Figures/*old*
+
+# Locally generated analysis-minimal participant panel (controlled until an
+# explicit disclosure review authorizes a public artifact).
+data/processed/*
+!data/processed/.gitkeep
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+
+# Generated outputs
+results/*
+!results/.gitkeep
+figures/generated/*
+!figures/generated/.gitkeep
+manuscript/build/
+# Stale stock Elsevier specimen retained only for forensic comparison.
+manuscript/cas-dc-sample.pdf
+
+# The public analysis release retains only the authoritative archived Figure 3
+# asset required by config/analysis.toml. Manuscript, editorial, and review files
+# are maintained separately.
+manuscript/*
+!manuscript/Figure3.png
+
+# Retained locally for reproduction but not distributable until source reuse
+# terms are confirmed. See data/manifest.csv and docs/data-provenance.md.
+data/derived/nps_alr_calibration.csv
+data/derived/alr_predictions_20210401_20220531.csv
+data/derived/site_locations.csv
+data/derived/utah_state_parks_monthly_visitation_2021.csv
+*.aux
+*.bcf
+*.blg
+*.bbl
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz

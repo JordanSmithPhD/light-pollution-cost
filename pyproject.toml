@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "alan-ces"
+version = "0.2.0"
+description = "Reproducible analysis for artificial light at night and cultural ecosystem services"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { file = "LICENSE" }
+authors = [{ name = "Jordan W. Smith" }]
+dependencies = [
+  "matplotlib==3.8.4",
+  "numpy==1.26.4",
+  "pandas==2.2.2",
+  "scipy==1.12.0",
+  "statsmodels==0.14.2",
+]
+
+[project.optional-dependencies]
+# Reserved dependencies for a future, separately reviewed acquisition package;
+# the current alan-ces CLI does not implement live data refresh.
+acquisition = [
+  "earthengine-api==1.5.12",
+  "geemap==0.35.3",
+  "googlemaps==4.10.0",
+  "meteostat==1.6.5",
+  "requests==2.32.3",
+]
+dev = [
+  "nbformat==5.10.4",
+  "pytest==8.3.5",
+  "ruff==0.11.2",
+]
+
+[project.scripts]
+alan-ces = "alan_ces.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/alan_ces"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]

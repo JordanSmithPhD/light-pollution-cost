@@ -1,0 +1,8 @@
+stage,count,unit,notes
+contacts approached,776,contacts,Pre-consent intercept contacts
+affirmative completed surveys,634,respondents,Retained under the verified affirmative participation-consent code
+excluded before analysis,142,contacts,Combined nonaffirmative and language-ineligible contacts; reasons are not separated to avoid a small cell
+dark-sky-dependent activity participants,388,respondents,Affirmative completed surveys reporting at least one qualifying activity
+primary common complete-case sample,333,choice sets,Dark-sky-dependent choice-model sample
+primary single-destination sensitivity sample,149,choice sets,Primary sample excluding any reported additional destination
+non-dark-sky common complete-case sample,202,choice sets,Supplementary choice-model sample
