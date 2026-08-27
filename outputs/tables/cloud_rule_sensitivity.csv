@@ -1,0 +1,3 @@
+model,cloud_rule,n_choice_sets,log_likelihood,index_coefficient_standardized,index_standard_error_clustered,index_p_value,one_index_unit_improvement_wtp_usd_per_chosen_trip
+bortle_residual,classes 2 and 3 forced to index 9,333,-549.3216294569551,-0.6457029012085084,0.11225251382257713,8.807096705411053e-09,61.33549206281593
+bortle_graded_cloud,graded 0.25 cloud penalty only; no forced 9,333,-551.0472802873211,-1.0981107988454444,0.26468536291727696,3.343099854989484e-05,207.67863770281164

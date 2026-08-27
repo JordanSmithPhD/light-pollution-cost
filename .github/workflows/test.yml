@@ -25,11 +25,5 @@ jobs:
         with:
           enable-cache: true
 
-      - name: Install locked development environment
-        run: uv sync --extra dev --frozen
-
-      - name: Run tests
-        run: uv run pytest
-
-      - name: Run lint checks
-        run: uv run ruff check src tests notebooks/reproduce_manuscript.ipynb
+      - name: Run tests and lint checks
+        run: make test

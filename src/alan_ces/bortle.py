@@ -102,7 +102,7 @@ def construct_bortle_scenario(
 
 
 def add_bortle_weight_scenarios(frame: pd.DataFrame) -> pd.DataFrame:
-    """Append the preregistered 3-by-3 reviewer sensitivity grid."""
+    """Append the prespecified 3-by-3 weight-sensitivity grid."""
     output = frame.copy()
     for scenario in BORTLE_WEIGHT_SCENARIOS:
         output[scenario.column] = construct_bortle_scenario(output, scenario)

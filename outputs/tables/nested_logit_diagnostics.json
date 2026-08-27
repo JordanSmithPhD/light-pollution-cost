@@ -1,0 +1,59 @@
+{
+  "fits": {
+    "conditional_logit_availability9": {
+      "covariance": "choice-set score sandwich with finite correction G/(G-K)",
+      "max_abs_gradient": 4.301183211457841e-05,
+      "observed_information": {
+        "condition_number": 189.19196953785067,
+        "maximum_eigenvalue": 179.74894865152342,
+        "minimum_eigenvalue": 0.950087623119553,
+        "positive_definite": true
+      },
+      "optimizer": {
+        "function_evaluations": 55,
+        "iterations": 50,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "status": 0,
+        "success": true
+      }
+    },
+    "nested_logit_availability9_geographic_k4": {
+      "covariance": "choice-set score sandwich with finite correction G/(G-K)",
+      "max_abs_gradient": 1.6977934670881975e-05,
+      "observed_information": {
+        "condition_number": 145.5317353890221,
+        "maximum_eigenvalue": 356.47234728043725,
+        "minimum_eigenvalue": 2.4494475127885202,
+        "positive_definite": true
+      },
+      "optimizer": {
+        "function_evaluations": 74,
+        "iterations": 69,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "status": 0,
+        "success": true
+      }
+    },
+    "nested_logit_full36_common_lambda": {
+      "covariance": "choice-set score sandwich with finite correction G/(G-K)",
+      "max_abs_gradient": 3.645688763875832e-05,
+      "observed_information": {
+        "condition_number": 595.0307265351363,
+        "maximum_eigenvalue": 306.42795261041465,
+        "minimum_eigenvalue": 0.5149783682512405,
+        "positive_definite": true
+      },
+      "optimizer": {
+        "function_evaluations": 55,
+        "iterations": 49,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "status": 0,
+        "success": true
+      }
+    }
+  },
+  "full_choice_support_warning": "Only nine alternatives are ever chosen; the common-lambda full-set fit is a low-power diagnostic and does not identify separate lambdas for four nests.",
+  "full_lambda_equals_one_log_likelihood_difference": 1.1368683772161603e-13,
+  "scope_warning": "The nine-site nested model changes the availability set and must be compared with its nine-site conditional-logit null, not directly with the 36-site model.",
+  "welfare_warning": "Specified-change WTP amounts are within-alternative trip-cost-equivalent comparisons, not systemwide log-sum welfare. The existing park-by-park accounting does not identify a nested-logit substitution welfare effect."
+}

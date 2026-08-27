@@ -24,4 +24,4 @@ The release rules are deliberately conservative:
 These thresholds are project disclosure controls, not a legal safe harbor or a
 claim that participation consent authorized open microdata release. Exact survey
 records, the expanded choice panel, the full codebook, and generated model panel
-remain controlled. See `data/README.md` for the access boundary.
+remain controlled. See `../README.md` for the access boundary.

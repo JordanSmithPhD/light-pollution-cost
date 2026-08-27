@@ -1,0 +1,6 @@
+metric,count,denominator,percent,detail
+effective skyglow cap binds,396,14371,2.7555493702595504,baseline 0.5 aerosol and 0.5 humidity amplification before clipping
+cloud-confidence override to index 9,4359,15762,27.655119908641037,Black Marble cloud-confidence classes 2 or 3
+primary model rows rounded to class 9,2935,11808,24.856029810298104,rounded canonical continuous index
+primary model class-9 rows also cloudy,2921,2935,99.52299829642249,cloud-confidence class 2 or 3
+chosen primary model rows rounded to class 9,58,333,17.41741741741742,chosen alternatives only

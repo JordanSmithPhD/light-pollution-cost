@@ -1,0 +1,7 @@
+stage,respondents_or_choice_sets,rows
+all survey contacts before consent eligibility screen,776,28712
+affirmative-consent respondent-by-alternative panel,634,23458
+dark-sky-dependent activity flag before model filtering,388,not applicable
+primary common complete-case choice sample,333,11808
+primary sample excluding any additional destination,149,5298
+non-dark-sky-dependent common complete-case sample,202,7176

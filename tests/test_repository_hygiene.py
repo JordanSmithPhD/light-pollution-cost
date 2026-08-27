@@ -4,17 +4,12 @@ from __future__ import annotations
 
 import csv
 import ipaddress
-import json
 import re
 from pathlib import Path
 
-import nbformat
-import pytest
-
 REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
-REPRODUCTION_NOTEBOOK = REPOSITORY_ROOT / "notebooks" / "reproduce_manuscript.ipynb"
 
-RELEASE_DIRECTORIES = ("src", "config", "docs", "tests", "notebooks")
+RELEASE_DIRECTORIES = ("src", "config", "tests", "outputs")
 TEXT_SUFFIXES = frozenset(
     {
         ".cfg",
@@ -35,7 +30,6 @@ TEXT_SUFFIXES = frozenset(
 )
 ROOT_METADATA_NAMES = frozenset(
     {
-        ".env.example",
         ".gitignore",
         ".python-version",
         "CITATION.cff",
@@ -49,11 +43,6 @@ ROOT_METADATA_NAMES = frozenset(
 DATA_DOCUMENTATION = (
     REPOSITORY_ROOT / "data" / "README.md",
     REPOSITORY_ROOT / "data" / "manifest.csv",
-)
-PUBLIC_MANUSCRIPT_FILES = (
-    REPOSITORY_ROOT / "manuscript" / "cas-dc-sample.tex",
-    REPOSITORY_ROOT / "manuscript" / "cas-dc-sample-marked.tex",
-    REPOSITORY_ROOT / "manuscript" / "gec-bibliography.bib",
 )
 PUBLIC_VALIDATION_DERIVATIVE = (
     REPOSITORY_ROOT / "data" / "derived" / "gan_vs_proxy_matched.csv"
@@ -98,7 +87,6 @@ def _release_scope_files() -> list[Path]:
             for path in public_data.rglob("*")
             if path.is_file() and path.suffix.lower() in TEXT_SUFFIXES
         )
-    paths.update(path for path in PUBLIC_MANUSCRIPT_FILES if path.is_file())
     return sorted(paths)
 
 
@@ -142,26 +130,6 @@ def test_release_scope_contains_no_obvious_credentials_or_respondent_output() ->
     assert not failures, "Sensitive material found in release scope:\n" + "\n".join(failures)
 
 
-def test_reproduction_notebook_is_valid_and_output_free() -> None:
-    if not REPRODUCTION_NOTEBOOK.exists():
-        pytest.skip("The public reproduction notebook has not been created yet")
-
-    raw_notebook = REPRODUCTION_NOTEBOOK.read_text(encoding="utf-8")
-    try:
-        payload = json.loads(raw_notebook)
-    except json.JSONDecodeError as exc:
-        pytest.fail(f"Reproduction notebook is not valid JSON: {exc}")
-
-    notebook = nbformat.from_dict(payload)
-    nbformat.validate(notebook)
-
-    for index, cell in enumerate(notebook.cells):
-        if cell.cell_type != "code":
-            continue
-        assert cell.outputs == [], f"Code cell {index} contains stored output"
-        assert cell.execution_count is None, f"Code cell {index} has an execution count"
-
-
 def test_public_validation_derivative_has_minimal_approved_schema() -> None:
     with PUBLIC_VALIDATION_DERIVATIVE.open(newline="", encoding="utf-8") as handle:
         reader = csv.reader(handle)
@@ -179,13 +147,7 @@ def test_intended_release_boundary_ignores_known_restricted_artifacts() -> None:
     assert {
         "analysis/",
         "data/processed/*",
-        "results/*",
-        "manuscript/build/",
-        "manuscript/cas-dc-sample.pdf",
-        "word-count.xlsx",
-        "aas-2028-presentation/",
-        "manuscript/Literature_Review.docx",
-        "data/derived/alr_predictions_20210401_20220531.csv",
-        "data/derived/site_locations.csv",
-        "data/derived/utah_state_parks_monthly_visitation_2021.csv",
+        "data/raw/*",
+        "outputs/tables/preflight.json",
+        "outputs/tables/run_manifest.json",
     } <= rules

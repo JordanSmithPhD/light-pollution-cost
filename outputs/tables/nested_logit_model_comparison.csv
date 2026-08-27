@@ -1,0 +1,5 @@
+analysis_scope,model,n_rows,n_choice_sets,n_alternatives,parameter_count,log_likelihood,aic,bic_choice_sets,lambda_parameterization
+full_retained_36_common_lambda_diagnostic,canonical_conditional_logit_full36,11808,333,36,16,-549.3216294569552,1130.6432589139104,1191.5735387535974,all lambdas fixed at 1
+full_retained_36_common_lambda_diagnostic,nested_logit_full36_common_lambda,11808,333,36,17,-549.2705818686327,1132.5411637372654,1197.279586066933,log_lambda_common
+nine_intercept_site_availability_sensitivity,conditional_logit_availability9,2975,333,9,16,-480.7619468357898,993.5238936715796,1054.4541735112666,all lambdas fixed at 1
+nine_intercept_site_availability_sensitivity,nested_logit_availability9_geographic_k4,2975,333,9,19,-467.5722980599463,973.1445961198926,1045.499303429521,"log_lambda_nest_1,log_lambda_nest_3,log_lambda_nest_4"

@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import hashlib
 from types import SimpleNamespace
 
 import matplotlib.pyplot as plt
@@ -215,18 +214,3 @@ def test_supplemental_figure_functions_write_readable_pngs(tmp_path) -> None:
             assert image.format == "PNG"
             assert image.height > 500
             assert image.width > 500
-
-
-def test_spatiotemporal_figure_materializes_checksum_pinned_archive(tmp_path) -> None:
-    archived_bytes = b"authoritative original Figure 3"
-    archived = tmp_path / "original-figure-3.png"
-    archived.write_bytes(archived_bytes)
-    config = _figure_config(tmp_path)
-    config.raw["figure3"] = {
-        "archived_source": archived.name,
-        "sha256": hashlib.sha256(archived_bytes).hexdigest(),
-    }
-
-    output = plot_spatiotemporal_bortle_alr(config)
-
-    assert output.read_bytes() == archived_bytes

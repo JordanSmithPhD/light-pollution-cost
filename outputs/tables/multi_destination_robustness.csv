@@ -1,0 +1,5 @@
+model,sample,n_choice_sets,night_sky_term,coefficient_standardized,standard_error_clustered,p_value,attribute_change,specified_change_wtp_usd_per_chosen_trip
+bortle_residual,full primary sample,333,bortle_observed_cont_z,-0.6457029012085084,0.11225251382257713,8.807096705411053e-09,-1.0,61.33549206281593
+bortle_residual_single_destination,single-destination trips only,149,bortle_observed_cont_z,-0.578951214346778,0.1619773255436445,0.0003512020766123455,-1.0,156.09402706409907
+alr,full primary sample,333,alr_mean_all_sky_calibrated_z,-2.872698320004211,0.7099900734315046,5.207564940676196e-05,-0.1,15.527925050481524
+alr_single_destination,single-destination trips only,149,alr_mean_all_sky_calibrated_z,-1.4155155995425104,1.000504544241059,0.15712662517493797,-0.1,24.16619700421643

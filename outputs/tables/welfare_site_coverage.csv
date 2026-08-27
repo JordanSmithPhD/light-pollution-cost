@@ -1,0 +1,38 @@
+park_unit,park_name,has_visitation,has_2021_sky_metrics,included,exclusion_reason
+1,Natural_Bridges_National_Monument,True,True,True,included
+2,Arches_National_Park,True,True,True,included
+3,Bryce_Canyon_National_Park,True,True,True,included
+4,Capitol_Reef_National_Park,True,True,True,included
+5,Antelope_Island_State_Park,True,True,True,included
+6,Fremont_Indian_State_Park,True,True,True,included
+7,Dead_Horse_Point_State_Park,True,True,True,included
+8,Goblin_Valley_State_Park,True,True,True,included
+9,Gunnison_Gorge_National_Conservation_Area,False,True,False,no mapped frozen visitation
+10,Canyonlands_National_Park,True,True,True,included
+11,Timpanogos_Cave_National_Monument,True,True,True,included
+12,Dinosaur_National_Monument,True,True,True,included
+13,Hovenweep_National_Monument,True,True,True,included
+14,Cedar_Breaks_National_Monument,True,True,True,included
+15,Zion_National_Park,True,True,True,included
+16,Pipe_Spring_National_Monument,True,True,True,included
+17,Grand_Canyon-Parashant_National_Monument,False,True,False,no mapped frozen visitation
+18,Grand_Canyon_National_Park,True,True,True,included
+19,"Flagstaff_Area_National_Monuments (Wupatki, Sunset Crater Volcano, and Walnut Canyon National Monuments)",True,True,True,included
+20,El_Morro_National_Monument,True,True,True,included
+21,Chaco_Culture_National_Historical_Park,True,True,True,included
+22,Valles_Caldera_National_Preserve,True,True,True,included
+23,Fort_Union_National_Monument,True,True,True,included
+24,Salinas_Pueblo_Missions_National_Monument,True,True,True,included
+25,Great_Sand_Dunes_National_Park_and_Preserve,True,True,True,included
+26,Chimney_Rock_National_Monument,False,True,False,no mapped frozen visitation
+27,Curecanti_National_Recreation_Area,True,True,True,included
+28,Black_Canyon_of_the_Gunnison_National_Park,True,True,True,included
+29,Valle_de_Oro_National_Wildlife_Refuge,False,True,False,no mapped frozen visitation
+30,East_Canyon_State_Park,True,True,True,included
+31,Rockport_State_Park,True,True,True,included
+32,Jordanelle_State_Park,True,True,True,included
+33,Steinaker_State_Park,True,True,True,included
+34,Goosenecks_State_Park,True,True,True,included
+35,Snow_Canyon_State_Park,True,True,True,included
+36,Glen_Canyon_National_Recreation_Area,False,True,False,no mapped frozen visitation
+37,Monument_Valley_Navajo_Tribal_Park,False,True,False,no mapped frozen visitation

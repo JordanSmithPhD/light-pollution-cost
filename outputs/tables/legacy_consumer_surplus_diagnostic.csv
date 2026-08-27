@@ -1,0 +1,5 @@
+model,population,mean_chosen_cost_usd,sigma_log_cost,standardized_cost_coefficient,legacy_cs_diagnostic_usd,legacy_cs_standard_error_usd,method
+alr,dark_sky_dependent,614.029571930767,1.0029232994435877,-2.740376675370423,224.72259736099824,16.86723077339873,mean chosen cost divided by negative raw log-cost coefficient; not log-sum CS
+bortle_residual,dark_sky_dependent,614.029571930767,1.0029232994435877,-2.4955441339757276,246.7696547027801,18.62348801845815,mean chosen cost divided by negative raw log-cost coefficient; not log-sum CS
+alr_non_dark,non_dark_sky_dependent,665.8943647047358,1.002407340975033,-3.917202469180508,170.4015569135429,19.75447084629696,mean chosen cost divided by negative raw log-cost coefficient; not log-sum CS
+bortle_residual_non_dark,non_dark_sky_dependent,665.8943647047358,1.002407340975033,-2.9173243611207185,228.80465689372556,22.083645533066385,mean chosen cost divided by negative raw log-cost coefficient; not log-sum CS

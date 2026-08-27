@@ -1,0 +1,19 @@
+{
+  "alternatives": 37,
+  "chosen_rows": 634,
+  "dark_sky_respondents": 388,
+  "excluded_nonaffirmative_respondents": 142,
+  "excluded_nonaffirmative_rows": 5254,
+  "legacy_bortle_lineage_comparable_rows": 23064,
+  "legacy_bortle_lineage_maximum_absolute_difference": 5.327104735913324,
+  "legacy_bortle_lineage_mean_absolute_difference": 0.8242468577055388,
+  "legacy_bortle_lineage_pearson_r": 0.9587658412725287,
+  "missing_skyglow_rows": 383,
+  "multi_destination_respondents": 370,
+  "output_path": "data/processed/model_panel.csv",
+  "respondents": 634,
+  "rows": 23458,
+  "same_date_choice_sets": 634,
+  "source_respondents": 776,
+  "source_rows": 28712
+}

@@ -1,0 +1,3 @@
+proxy,target,n,pearson_r,p_value_two_sided
+bortle_observed_cont,sqmreading,24,-0.5115643078501593,0.010614518860580215
+bortle_observed_cont,limitingmag,101,-0.015152565788334064,0.8804533560229252

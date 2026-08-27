@@ -1,4 +1,4 @@
-"""Command-line interface for the migrated analysis."""
+"""Command-line interface for the manuscript analysis."""
 
 from __future__ import annotations
 
@@ -48,7 +48,7 @@ def main(argv: list[str] | None = None) -> int:
                     "status": report["status"],
                     "analysis_version": report["analysis_version"],
                     "invariants": report["invariants"],
-                    "report": "results/preflight.json",
+                    "report": "outputs/tables/preflight.json",
                 }
             )
         elif args.command == "prepare":

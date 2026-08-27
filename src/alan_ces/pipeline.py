@@ -1,4 +1,4 @@
-"""Deterministic, offline orchestration for the migrated analysis."""
+"""Deterministic, offline orchestration for the manuscript analysis."""
 
 from __future__ import annotations
 

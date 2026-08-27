@@ -1,0 +1,5 @@
+scope,metric,park_count,park_month_rows,target_month_visits,share_of_all_target_month_visits,participation_share,total_loss_lower_usd,total_loss_upper_usd
+all mapped welfare sites,bortle,31,124,10241641.274677003,1.0,0.5,23550540.72888567,68510663.93857647
+all mapped welfare sites,alr,31,124,10241641.274677003,1.0,0.5,11835289.84341382,34429934.08993111
+nine intercept-survey sites only,bortle,9,36,4351345.384723,0.4248679745776618,0.5,10459627.01003844,30428005.847384553
+nine intercept-survey sites only,alr,9,36,4351345.384723,0.4248679745776618,0.5,4915513.060107511,14299674.356676396

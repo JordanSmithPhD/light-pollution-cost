@@ -176,7 +176,7 @@ def preflight(config: AnalysisConfig, *, write_report: bool = True) -> dict[str,
 
 
 def check_model_regression(config: AnalysisConfig, suite: ModelSuite) -> pd.DataFrame:
-    """Compare current estimates with versioned legacy numerical targets."""
+    """Compare current estimates with versioned numerical targets."""
     settings = config.raw.get("regression_benchmarks", {})
     tolerance = float(settings.get("coefficient_tolerance", 0.02))
     likelihood_tolerance = float(settings.get("log_likelihood_tolerance", 0.15))
@@ -287,7 +287,7 @@ def write_run_manifest(
         "repository_commit_status": (
             "recorded" if repository_commit is not None else "unavailable_not_a_git_working_tree"
         ),
-        "command": "uv run alan-ces reproduce",
+        "command": "make reproduce",
         "python": sys.version,
         "platform": platform.platform(),
         "packages": packages,

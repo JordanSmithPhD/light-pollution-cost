@@ -1,0 +1,35 @@
+source,source_label,park_unit,mapping_status
+NPS,Arches_National_Park,2,mapped
+NPS,Black_Canyon_of_the_Gunnison_National_Park,28,mapped
+NPS,Bryce_Canyon_National_Park,3,mapped
+NPS,Canyonlands_National_Park,10,mapped
+NPS,Capitol_Reef_National_Park,4,mapped
+NPS,Cedar_Breaks_National_Monument,14,mapped
+NPS,Chaco_Culture_National_Historical_Park,21,mapped
+NPS,Curecanti_National_Recreation_Area,27,mapped
+NPS,Dinosaur_National_Monument,12,mapped
+NPS,El_Morro_National_Monument,20,mapped
+NPS,Flagstaff_Area_National_Monuments_TOTAL_(WUPA+SUCR+WACA),19,mapped
+NPS,Fort_Union_National_Monument,23,mapped
+NPS,Grand_Canyon_National_Park,18,mapped
+NPS,Great_Sand_Dunes_National_Park_and_Preserve,25,mapped
+NPS,Hovenweep_National_Monument,13,mapped
+NPS,Natural_Bridges_National_Monument,1,mapped
+NPS,Pipe_Spring_National_Monument,16,mapped
+NPS,Salinas_Pueblo_Missions_National_Monument,24,mapped
+NPS,Sunset_Crater_Volcano_National_Monument,,not in site registry
+NPS,Timpanogos_Cave_National_Monument,11,mapped
+NPS,Valles_Caldera_National_Preserve,22,mapped
+NPS,Walnut_Canyon_National_Monument,,not in site registry
+NPS,Wupatki_National_Monument,,not in site registry
+NPS,Zion_National_Park,15,mapped
+Utah State Parks,Antelope_Island_State_Park,5,mapped
+Utah State Parks,Fremont_Indian_State_Park,6,mapped
+Utah State Parks,Dead_Horse_Point_State_Park,7,mapped
+Utah State Parks,Goblin_Valley_State_Park,8,mapped
+Utah State Parks,East_Canyon_State_Park,30,mapped
+Utah State Parks,Rockport_State_Park,31,mapped
+Utah State Parks,Jordanelle_State_Park,32,mapped
+Utah State Parks,Steinaker_State_Park,33,mapped
+Utah State Parks,Goosenecks_State_Park,34,mapped
+Utah State Parks,Snow_Canyon_State_Park,35,mapped

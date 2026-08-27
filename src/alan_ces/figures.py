@@ -2,7 +2,6 @@
 
 from __future__ import annotations
 
-import shutil
 from pathlib import Path
 from textwrap import fill
 
@@ -11,7 +10,7 @@ import numpy as np
 import pandas as pd
 
 from alan_ces.config import AnalysisConfig
-from alan_ces.io import DataContractError, read_csv, sha256_file
+from alan_ces.io import DataContractError, read_csv
 from alan_ces.models import ModelFit, ModelSuite
 from alan_ces.validation import (
     PROXY_COLUMN,
@@ -683,26 +682,10 @@ def spatiotemporal_bortle_alr_data(
 
 
 def plot_spatiotemporal_bortle_alr(config: AnalysisConfig) -> Path:
-    """Materialize the exact original Figure 3 or rebuild its notebook layout."""
+    """Generate Figure 3 from frozen inputs using the original notebook layout."""
     figure_dir = config.output_path("figures_dir")
     figure_dir.mkdir(parents=True, exist_ok=True)
     output = figure_dir / "spatiotemporal_bortle_alr.png"
-
-    archived = config.raw.get("figure3", {})
-    archived_source = archived.get("archived_source")
-    if archived_source:
-        source = config.root / str(archived_source)
-        if not source.is_file():
-            raise DataContractError(f"Archived Figure 3 asset is missing: {source}")
-        expected_sha256 = str(archived.get("sha256", "")).strip().lower()
-        actual_sha256 = sha256_file(source)
-        if not expected_sha256 or actual_sha256 != expected_sha256:
-            raise DataContractError(
-                "Archived Figure 3 checksum mismatch: "
-                f"expected {expected_sha256 or '[not configured]'}, observed {actual_sha256}"
-            )
-        shutil.copyfile(source, output)
-        return output
 
     sky = read_csv(
         config.input_path("sky_panel"),

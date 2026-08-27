@@ -13,8 +13,8 @@ from alan_ces.prepare import filter_affirmative_consent
 
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_DATA = ROOT / "data" / "public"
-SAMPLE_FLOW = PUBLIC_DATA / "survey_sample_flow_v0.2.0.csv"
-DESCRIPTIVES = PUBLIC_DATA / "survey_descriptives_v0.2.0.csv"
+SAMPLE_FLOW = PUBLIC_DATA / "survey_sample_flow.csv"
+DESCRIPTIVES = PUBLIC_DATA / "survey_descriptives.csv"
 MANIFEST = ROOT / "data" / "manifest.csv"
 
 
@@ -124,9 +124,9 @@ def test_public_sample_flow_contains_only_safe_aggregate_counts() -> None:
     ].item() == 142
 
 
-def test_controlled_input_checksum_is_absent_from_public_manifest() -> None:
+def test_requested_survey_checksum_is_absent_from_public_manifest() -> None:
     manifest = pd.read_csv(MANIFEST, keep_default_na=False)
-    controlled = manifest.loc[manifest["access"].eq("controlled")]
+    controlled = manifest.loc[manifest["access"].eq("available-on-request")]
 
     assert not controlled.empty
     assert controlled["sha256"].eq("").all()

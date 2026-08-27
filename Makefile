@@ -1,19 +1,10 @@
-.PHONY: sync sync-dev preflight reproduce test lint
-
-sync:
-	uv sync --frozen
-
-sync-dev:
-	uv sync --extra dev --frozen
-
-preflight:
-	uv run alan-ces preflight
+.PHONY: reproduce test
 
 reproduce:
+	uv sync --frozen
 	uv run alan-ces reproduce
 
-test: sync-dev
+test:
+	uv sync --extra dev --frozen
 	uv run pytest
-
-lint: sync-dev
-	uv run ruff check src tests notebooks/reproduce_manuscript.ipynb
+	uv run ruff check src tests

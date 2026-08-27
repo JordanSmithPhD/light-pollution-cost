@@ -1,0 +1,4 @@
+model,reference_category,destination_category,coefficient,standard_error_clustered,p_value,signed_specified_change_wtp_usd_per_chosen_trip,absolute_loss_usd_per_trip,n_choice_sets
+bortle_categorical_requested_bins,1--2,3--4,0.195554068535669,0.25932253599754473,0.4507916220962007,51.20825117670255,51.20825117670255,333
+bortle_categorical_requested_bins,1--2,5--6,-1.9153141388412187,0.6609207106846262,0.003756123404293347,-333.8291178218315,333.8291178218315,333
+bortle_categorical_requested_bins,1--2,7--9,-0.6387041148870376,0.25940650393198766,0.013809740636981854,-141.34821720582678,141.34821720582678,333

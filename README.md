@@ -1,65 +1,83 @@
 # Artificial Light at Night and Cultural Ecosystem Services
 
-This repository contains the reproducible analysis supporting **“Artificial Light at Night Erodes Cultural Ecosystem Services at Scale.”**
+This repository contains the data and Python code used for the article
+**“Artificial Light at Night Erodes Cultural Ecosystem Services at Scale.”**
+The workflow prepares the survey choice panel, fits the choice models and
+robustness checks, calculates the reported monetary scenarios, and regenerates
+the statistical tables and figures.
 
-The default workflow is offline: it uses immutable snapshots of API-derived environmental and visitation data and never contacts Google Maps, Google Earth Engine, Meteostat, or the NPS API. Refreshing those sources is a separate, explicit acquisition task because live responses can change and some services require credentials or incur cost.
+## Reproduce the analysis
 
-## Important release status
+Requirements: Python 3.12, `make`, and
+[`uv`](https://docs.astral.sh/uv/getting-started/installation/). The release was
+tested with Python 3.12.11 on macOS (Apple silicon).
 
-The migration audit found that the legacy public notebook is not a trustworthy executable record: its source differs from its stored outputs, several code cells are syntactically invalid, synthetic fallbacks can masquerade as research output, and stored outputs expose respondent identifiers. The notebook and the two original Colab notebooks are therefore treated as restricted legacy material, not canonical source.
-
-The controlled survey files contain direct and quasi-identifiers and are not part of the public repository. The preparation stage validates the consent field and retains only affirmative-consent choice sets before constructing the model panel. The public release includes only disclosure-minimized one-way survey aggregates under `data/public/`; the exact respondent-level panel remains controlled. See [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md), [data/README.md](data/README.md), and [docs/migration-audit.md](docs/migration-audit.md).
-
-The public repository is assembled from an explicit release allowlist. The restricted legacy `analysis/` workspace, model panel, local run manifest, review-held inputs, and editorial files are intentionally absent; see [docs/release-checklist.md](docs/release-checklist.md).
-
-## Quick start
-
-Requirements: Python 3.12 and [uv](https://docs.astral.sh/uv/).
-
-The full run also requires the controlled survey panel and every `review-license` or `review-release` input at the exact paths in `data/manifest.csv`. They are retained locally here but intentionally absent from a public clone until access/reuse review is complete. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for provisioning and verification details.
-
-```bash
-uv sync --frozen
-uv run alan-ces preflight
-uv run alan-ces reproduce
-```
-
-`preflight` checks file materialization, schemas, manifest coverage, checksums, and core panel invariants before any model is fitted. The preparation stage enforces the analysis-minimal schema and sensitive-name denylist; the test suite scans the intended release surface for obvious credentials and respondent output. `reproduce` writes new artifacts under `data/processed/`, `results/`, and `figures/generated/`; it never overwrites source data.
-
-For development:
+1. Clone this repository.
+2. Request the survey data from the primary author, Jordan W. Smith, at
+   [jordan.smith@usu.edu](mailto:jordan.smith@usu.edu).
+3. Save the analysis-ready survey file as `data/raw/survey.csv`.
+4. From the repository root, run:
 
 ```bash
-uv sync --extra dev --frozen
-uv run pytest
-uv run ruff check src tests notebooks/reproduce_manuscript.ipynb
+make reproduce
 ```
 
-Analysis version `0.2.0` has an automated verification suite covering model calculations, figures, privacy controls, and repository hygiene. Its canonical Bortle-like index is reconstructed from the frozen component panel rather than accepted from the legacy respondent panel. The release workflow also fits a prespecified 3-by-3 component-weight grid, a graded-cloud alternative, exact and sparse-pooled Bortle categories, a single-destination sample, participation and geographic-scope welfare sensitivities, 75th/90th-percentile quality-target stress tests, and two geographic nested-logit diagnostics. These are sensitivity analyses, not automatic scientific endorsements of the inherited index or welfare scenario; exact definitions and interpretation limits are in [REPRODUCIBILITY.md](REPRODUCIBILITY.md) and [docs/assumptions.md](docs/assumptions.md).
+That single command installs the locked environment, validates the input files,
+runs the complete analysis without manual intervention, and writes the results
+to `outputs/tables/` and `outputs/figures/`. The verified run takes about three
+minutes. After the Python environment is installed, the analysis runs offline.
 
-## Repository layout
+A successful run reports these key checks:
+
+- 634 affirmative-consent survey respondents and 23,458 choice-panel rows;
+- 333 choice sets and 11,808 rows in the primary model sample;
+- primary residual-Bortle log likelihood: -549.3216; and
+- primary ALR log likelihood: -556.0333.
+
+The repository includes the verified aggregate tables and figures so results can
+be inspected before obtaining the survey file and compared with a new run.
+
+## Data availability
+
+All non-survey inputs required by the workflow are included under
+`data/derived/`. Their sources, dates, formats, and checksums are documented in
+[`data/README.md`](data/README.md) and `data/manifest.csv`.
+
+The raw survey data and analysis-ready choice panel are not posted publicly
+because they contain potentially identifying information. They will be made
+available by the primary author upon reasonable request at
+[jordan.smith@usu.edu](mailto:jordan.smith@usu.edu). Public, non-identifying
+survey summaries are provided under `data/public/`.
+
+## Repository contents
 
 ```text
-src/alan_ces/          Tested analysis package and command-line interface
-config/                Versioned analysis decisions and expected benchmarks
-data/                  Data documentation and immutable non-sensitive snapshots
-notebooks/             Thin, output-free public walkthrough
-tests/                 Unit, integration, privacy, and regression checks
-results/               Machine-generated tables and run manifests
-figures/generated/     Machine-generated figures
-analysis/              Restricted legacy workspace; deliberately absent publicly
-manuscript/            Authoritative archived Figure 3 asset used by the pipeline
-docs/                   Audit, provenance, assumptions, and reproducibility notes
+config/             Analysis parameters and numerical benchmarks
+data/derived/       Frozen non-survey inputs used by the workflow
+data/public/        Non-identifying aggregate survey summaries
+data/raw/           Location for the requested survey file
+outputs/tables/     Verified statistical results regenerated by the workflow
+outputs/figures/    Verified figures regenerated by the workflow
+src/alan_ces/       Analysis code
+tests/              Automated calculation and data-integrity checks
 ```
 
-## Reproduction levels
+The random seed and all model, sensitivity, and welfare parameters are recorded
+in `config/analysis.toml`. The continuous Bortle-like index is a constructed
+measure combining skyglow, moon, aerosol, humidity, and cloud conditions; it is
+not a direct visual Bortle observation. The welfare outputs are scenario estimates
+for April, May, September, and October 2021, not annual causal damage estimates.
 
-- **Core statistical reproduction**: prepare the analysis-minimal choice panel, reconstruct the canonical Bortle-like index, fit the conditional-logit specifications and prespecified robustness models, run geographic nested-logit diagnostics, export coefficients, calculate implied WTP for specified attribute improvements as equivalent trip-cost changes at mean chosen-trip cost, and export the explicitly legacy cost-coefficient diagnostic (not log-sum consumer surplus).
-- **Welfare reproduction**: additionally uses frozen monthly visitation data to regenerate park-month welfare-loss estimates and participation-, scope-, weight-, cloud-rule, and 75th/90th-percentile quality-target sensitivity tables.
-- **Validation reproduction**: additionally uses the field-minimized frozen Globe at Night match. The archived ALR calibration cannot yet be rerun from the retained observation table alone and remains an explicit migration hold.
-- **Future data refresh (not implemented)**: would re-query authenticated/live services through a separately reviewed acquisition package. It is not part of the current CLI or default workflow.
+## Verify the code
 
-Known scientific discrepancies discovered during migration are recorded in [docs/assumptions.md](docs/assumptions.md). The pipeline reports them; it does not silently force results to match hard-coded manuscript values.
+The tests do not require the restricted survey file:
+
+```bash
+make test
+```
 
 ## Citation and license
 
-Use [CITATION.cff](CITATION.cff) to cite the software. Code is released under the MIT License; datasets and third-party assets retain their original licenses and access restrictions. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for source-specific attribution and terms.
+Citation information is in [`CITATION.cff`](CITATION.cff). The analysis code is
+released under the MIT License. Third-party datasets retain the source terms and
+attribution described in `data/README.md`.
