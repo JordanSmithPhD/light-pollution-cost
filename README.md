@@ -1,4 +1,4 @@
-![Artificial Light at Night Erodes Cultural Ecosystem Services at Scale.](assets/readme-banner.png)
+![Artificial Light at Night Erodes Cultural Ecosystem Services at Scale.](assets/readme-banner-watercolor.png)
 
 # Artificial Light at Night and Cultural Ecosystem Services
 
